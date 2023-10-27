@@ -28,21 +28,22 @@ one of those group comprised of friends who were also colleagues, creative types
 One day, Sal was dealing with a pesky client, Sal, Alex and Joseph were on a zoom call, hanging out, and dialed Raed in late.
 They wanted to build a customer service page. The customer service page is a forever under construction page. 
 Raed said fuck it, and whipped together the page in 2 hours.
-
 **bettercallsal.construction was born**
 
+## tech
 >raed: that page was hobbled together using the .fit setup but the .biz rendering.
 It was the typical situation of 3 use cases gotta push you into a framework and I started thinking of rebuilding and re platforming all 3 sites
 
 # Multiverse birth
-Having established 3 flavors of the better call sal site, the momentum to create other pages and parodies was high. It was parody of other things, parody of the site itself, parody of pardoies, inside joke after inside joke ....
+Having established 3 flavors of the better call sal site, the momentum to create other pages and parodies was high. It was parody of other things, parody of the site itself, parody of parodies ....
 
 * ted scanned sal's head and joseph created a 3d model of sal's head
 * alex hacked classic paintings and photoshopped sal's face on them. he now had a collection of pandemic zoom collages and artwork parodies
 **bettercallsal.art was born!**
-* joseph hacked 3 unity games and created a sal version of mario, package and solitaire: **bettercallsal.games was born!**
+* joseph hacked 3 unity games and created a sal version of mario, pacman and solitaire: **bettercallsal.games was born!**
 * joseph materialized the .art images into a 3d gallery and used the 3d head scan, **bettercallsal..gallery was born!**
 * sal decided to continue the portfolio tradition, and build a real non jokey portfolio of his music projects: **bettercallsal.rocks was born!**
  
+## tech
 >raed: decided to replatform and explore Next.js. It is a perfect tool for static rendering. Each website is a single page app 
-I was already very comfortable with React. Styled components made sense given the quirky design. Instead of using JSON to render on the client side, Next.js allowed me to render everything once my machine and publish static page that performed well and had good SEO
+I was already very comfortable with React. Styled components made sense given the quirky design. Instead of using JSON to render on the client side, Next.js allowed me to render everything once on my machine and publish static page that performed well and had good SEO
