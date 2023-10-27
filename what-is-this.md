@@ -1,6 +1,6 @@
 # Beginning
 Sal, audio engineer.
-Raed, web developer, 
+Raed, web developer.
 We are both big fans of breaking bad / better call saul
 
 # 2016
@@ -13,7 +13,7 @@ https://github.com/raedatoui/bettercallsal.biz
 # 2020 - pandemic
 for the 4 previous, we did minimal updates, just added some content. but when the pandemic hit, remote and online fitness exploded.
 we used to practice yoga together and try to be fit. 
-we started following and saving fitness videos online. 
+we started following and saving fitness videos online for our private use
 we compiled those videos for our personal use, **bettercallsal.fit was born!**
 
 ## tech
@@ -43,7 +43,8 @@ Having established 3 flavors of the better call sal site, the momentum to create
 * joseph hacked 3 unity games and created a sal version of mario, pacman and solitaire: **bettercallsal.games was born!**
 * joseph materialized the .art images into a 3d gallery and used the 3d head scan, **bettercallsal..gallery was born!**
 * sal decided to continue the portfolio tradition, and build a real non jokey portfolio of his music projects: **bettercallsal.rocks was born!**
+* with the desire to launch the multiver, we decided that we should take down the fitness videos we had saved at the onset of the pandemic in 2020. Sal selected his favorite 12 videos in various categories and recoded a live interpreation of them guerrilla style.
  
 ## tech
->raed: decided to replatform and explore Next.js. It is a perfect tool for static rendering. Each website is a single page app 
+>raed: decided to replatform and explore Next.js. It is a perfect tool for static rendering. Each website is a single page app.
 I was already very comfortable with React. Styled components made sense given the quirky design. Instead of using JSON to render on the client side, Next.js allowed me to render everything once on my machine and publish static page that performed well and had good SEO
