@@ -3,7 +3,7 @@ Sal, audio engineer.
 
 Raed, web developer.
 
-We are both big fans of the Breaking Bad and Better Call Saul TV series.
+They are both big fans of the Breaking Bad and Better Call Saul TV series.
 
 # 2016
 Sal is well into his career as an audio engineer in NYC. 
@@ -13,19 +13,19 @@ He wanted a portfolio site, but he wanted to be inspired by the Better Call Saul
 **bettercallsal.biz was born!**
 
 ## tech
-> raed: pet project, single static hard coded page, with vanilla js and plenty of css. most of the site was built in 2 days, freestyling the CSS
+> raed: it was a fun pet project, single static hard coded page, with vanilla js and plenty of css. most of the site was built in 2 days, freestyling the CSS
 https://github.com/raedatoui/bettercallsal.biz
 
 # 2020 - pandemic
-During the 4 previous year, we did minimal updates, just added some content reflecting new projects Sal had worked on.
+During the 4 previous year, they made minimal updates: just added some content reflecting new projects Sal had worked on.
 
 When the pandemic hit, remote and online fitness exploded.
 
 Sal and Raed used to practice yoga together pretty regularly before the pandemic.
 
-We started following and saving fitness videos online and exercising from home or in parks.
+They started following and saving fitness videos online and exercising from home or in parks.
 
-We compiled 500 videos and made an exercise library for our personal use with our partners.
+They compiled 500 videos and made an exercise library for our personal use with our partners.
 
 **bettercallsal.fit was born!**
 
@@ -39,9 +39,9 @@ The 2 builds, .biz and .fit were separate and i was already thinking of unifying
 https://github.com/raedatoui/bettercallsal.biz/pull/3
 
 # 2022 
-During the pandemic, we used to get on zoom calls with various groups of friends, hang out, joke around, have a good time.
+During the pandemic, they used to get on zoom calls with various groups of friends, hang out, joke around, have a good time.
 
-One of those group comprised of friends who were also colleagues of Sal, creative types. 
+One of those group comprised of friends who were also colleagues of Sal, creative types.
 
 Alex started making live collages of people and their backgrounds.
 
