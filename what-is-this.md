@@ -21,7 +21,7 @@ During the 4 previous year, we did minimal updates, just added some content refl
 
 When the pandemic hit, remote and online fitness exploded.
 
-We used to practice yoga together pretty regularly before the pandemic.
+Sal and Raed used to practice yoga together pretty regularly before the pandemic.
 
 We started following and saving fitness videos online and exercising from home or in parks.
 
@@ -30,11 +30,15 @@ We compiled 500 videos and made an exercise library for our personal use with ou
 **bettercallsal.fit was born!**
 
 ## tech
->raed: I kept the same codebase, but i just added json to render content and the navigation instead of hard coding them. I did other improvements and updates to the site after 4 years of not making any changes to it
-the 2 builds, .biz and .fit were separate and i was already thinking of unifying them
+>raed: I kept the same codebase, but I just added json to render content and the navigation instead of hard coding them. 
+
+I did other improvements and updates to the site after 4 years of not making any changes to it.
+
+The 2 builds, .biz and .fit were separate and i was already thinking of unifying them.
+
 https://github.com/raedatoui/bettercallsal.biz/pull/3
 
-2022 
+# 2022 
 During the pandemic, we used to get on zoom calls with various groups of friends, hang out, joke around, have a good time.
 
 One of those group comprised of friends who were also colleagues of Sal, creative types. 
