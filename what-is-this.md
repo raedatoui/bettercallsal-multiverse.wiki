@@ -14,7 +14,7 @@ https://github.com/raedatoui/bettercallsal.biz/blob/master/src/stylesheets/skele
 for the 4 previous, we did minimal updates, just added some content. but when the pandemic hit, remote and online fitness exploded.
 we used to practice yoga together and try to be fit. 
 we started following and saving fitness videos online. 
-we compiled those videos for our personal use, bettercallsal.fit was born.
+we compiled those videos for our personal use, **bettercallsal.fit was born!**
 
 ## tech
 >raed: I kept the same codebase, but i just added json to render content and the navigation instead of hard coding them. I did other improvements and updates to the site after 4 years of not making any changes to it
@@ -22,29 +22,27 @@ the 2 builds, .biz and .fit were separate and i was already thinking of unifying
 https://github.com/raedatoui/bettercallsal.biz/pull/3
 
 2022 
-during the pandemic, we used to get on zoom calls with various groups of friends, hang out, joke around, have a good time
+During the pandemic, we used to get on zoom calls with various groups of friends, hang out, joke around, have a good time
 one of those group comprised of friends who were also colleagues, creative types. alex started making live collages of people and their backgrounds, many jokes were made about better call sal, what it can be, what other incarnations
 
-sal was dealing with a pesky client, sal, alex and joseph were on a call, hanging out, and dialed raed late. they wanted to build a customer service page. raed said fuck it, and whipped together the page in 2 hours.
-the custome service page is a forever under construction page. 
-.construction was born
+One day, Sal was dealing with a pesky client, Sal, Alex and Joseph were on a zoom call, hanging out, and dialed Raed in late.
+They wanted to build a customer service page. The customer service page is a forever under construction page. 
+Raed said fuck it, and whipped together the page in 2 hours.
 
--- tech
-that page was hobbled together using the .fit setup but the .biz rendering very quick.y it was the typical situation of 3 use cases gotta push you into a framework. 
+**bettercallsal.construction was born**
 
-Multiverse birth!
-having established 3 flavors of the better call sal site, the momentum to create other pages and parodies was high. It was parody of other things, parody of the site itself, parody of pardoies, inside joke after inside joke ....
+>raed: that page was hobbled together using the .fit setup but the .biz rendering.
+It was the typical situation of 3 use cases gotta push you into a framework and I started thinking of rebuilding and re platforming all 3 sites
 
-ted scanned sal;s head and joseph created a 3d model of sal's head
+# Multiverse birth
+Having established 3 flavors of the better call sal site, the momentum to create other pages and parodies was high. It was parody of other things, parody of the site itself, parody of pardoies, inside joke after inside joke ....
 
-alex hacked classic paintings and photoshopped sal's face on them. he now had a collection of pandemic zoom collages and artwork parodies
-.art was born!
-
-joseph hacked 3 unity games and created a sal version of mario, package and solitaire: .games was born!
-
-joseph materialized the .art images into a 3d gallery, .gallery was born
-
-sal decided to continue the portfolio tradition, and build a real non jokey portfolio of his music projects: .rocks was born!
+* ted scanned sal's head and joseph created a 3d model of sal's head
+* alex hacked classic paintings and photoshopped sal's face on them. he now had a collection of pandemic zoom collages and artwork parodies
+**bettercallsal.art was born!**
+* joseph hacked 3 unity games and created a sal version of mario, package and solitaire: **bettercallsal.games was born!**
+* joseph materialized the .art images into a 3d gallery and used the 3d head scan, **bettercallsal..gallery was born!**
+* sal decided to continue the portfolio tradition, and build a real non jokey portfolio of his music projects: **bettercallsal.rocks was born!**
  
-late 2022
-raed decided to re
+>raed: decided to replatform and explore Next.js. It is a perfect tool for static rendering. Each website is a single page app 
+I was already very comfortable with React. Styled components made sense given the quirky design. Instead of using JSON to render on the client side, Next.js allowed me to render everything once my machine and publish static page that performed well and had good SEO
