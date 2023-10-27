@@ -4,7 +4,7 @@ Raed, web developer.
 We are both big fans of the Breaking Bad and Better Call Saul TV series.
 
 # 2016
-Sal is well into his career as an audio engineer in NYC. He wanted a portfolio site, but he wanted to be inspired by the Better Call Saul TV show. Better Call Sal! was born
+Sal is well into his career as an audio engineer in NYC. He wanted a portfolio site, but he wanted to be inspired by the Better Call Saul TV show. **bettercallsal.biz was born!**
 
 ## tech
 > raed: pet project, single static hard coded page, with vanilla js and plenty of css. most of the site was built in 2 days, freestyling the CSS
