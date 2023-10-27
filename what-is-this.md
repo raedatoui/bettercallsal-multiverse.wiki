@@ -8,7 +8,7 @@ Sal is well into his career as an audio engineer in NYC. He wanted a portfolio s
 
 ## tech
 > raed: pet project, single static hard coded page, with vanilla js and plenty of css. most of the site was built in 2 days, freestyling the CSS
-https://github.com/raedatoui/bettercallsal.biz/blob/master/src/stylesheets/skeleton.css
+https://github.com/raedatoui/bettercallsal.biz
 
 # 2020 - pandemic
 for the 4 previous, we did minimal updates, just added some content. but when the pandemic hit, remote and online fitness exploded.
