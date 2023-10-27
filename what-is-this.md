@@ -11,10 +11,11 @@ Sal is well into his career as an audio engineer in NYC. He wanted a portfolio s
 https://github.com/raedatoui/bettercallsal.biz
 
 # 2020 - pandemic
-for the 4 previous, we did minimal updates, just added some content. but when the pandemic hit, remote and online fitness exploded.
-we used to practice yoga together and try to be fit. 
-we started following and saving fitness videos online for our private use
-we compiled those videos for our personal use, **bettercallsal.fit was born!**
+During the 4 previous year, we did minimal updates, just added some content reflecting new projects Sal had worked on. 
+When the pandemic hit, remote and online fitness exploded.
+we used to practice yoga together pretty regularly before the pandemic.
+we started following and saving fitness videos online and exercising from hone or outside.
+we compiled 500 videos and made an exercise library for our personal use with our partners.  **bettercallsal.fit was born!**
 
 ## tech
 >raed: I kept the same codebase, but i just added json to render content and the navigation instead of hard coding them. I did other improvements and updates to the site after 4 years of not making any changes to it
