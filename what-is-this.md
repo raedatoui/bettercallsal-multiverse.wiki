@@ -17,15 +17,15 @@ He wanted a portfolio site, but he wanted to be inspired by the Better Call Saul
 https://github.com/raedatoui/bettercallsal.biz
 
 # 2020 - pandemic
-During the 4 previous year, they made minimal updates: just added some content reflecting new projects Sal had worked on.
+During the 4 previous years, they made minimal updates: just added some content reflecting new projects Sal had worked on.
 
 When the pandemic hit, remote and online fitness exploded.
 
 Sal and Raed used to practice yoga together pretty regularly before the pandemic.
 
-They started following and saving fitness videos online and exercising from home or in parks.
+They did their exercising from home or in parks, and relied on instagram live feeds to follow workouts
 
-They compiled 500 videos and made an exercise library for our personal use with our partners.
+Sal was transformed. He wanted to become a fitness influencer.
 
 **bettercallsal.fit was born!**
 
